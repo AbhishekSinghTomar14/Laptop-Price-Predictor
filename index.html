@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laptop Price Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+    <h1>Laptop Price Predictor</h1>
+    <p>Estimate the price of your ideal laptop</p>
+</header>
+
+    <div class="container">
+        <div class="input-group">
+            <label for="brand">Brand:</label>
+            <select id="brand" onchange="changeProcessor()">
+                <option value="Apple">Apple</option>
+                <option value="Asus">Asus</option>
+                <option value="Dell">Dell</option>
+                <option value="HP">HP</option>
+                <option value="Lenovo">Lenovo</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label for="processor">Processor:</label>
+            <select id="processor">
+                <!-- Populated by JS on load / brand change -->
+                <option value="M1">M1</option>
+                <option value="M2">M2</option>
+                <option value="M3">M3</option>
+                <option value="M4">M4</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label for="ram">RAM (GB):</label>
+            <select id="ram">
+                
+                <option value="8">8</option>
+                <option value="16">16</option>
+                <option value="32">32</option>
+
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label for="ssd">SSD (GB):</label>
+            <select id="ssd">
+                
+                <option value="256">256GB</option>
+                <option value="512">512GB</option>
+                <option value="1024">1TB</option>
+            </select>
+        </div>
+
+        <div class="but">
+            <button onclick="predictPrice()">Predict Price <span id="predictedPrice"></span></button>
+        </div>
+
+       
+            
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

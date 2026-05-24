@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Lato:wght@400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #f5efe6;
+}
+
+/* ── Header ── */
+.header {
+    text-align: center;
+    padding: 28px 0 20px;
+}
+
+.header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: #5a3e28;
+    letter-spacing: 0.5px;
+}
+
+.header p {
+    font-size: 13px;
+    color: #9c7a5a;
+    margin-top: 4px;
+}
+
+/* ── Card container ── */
+.container {
+    max-width: 480px;
+    margin: 0 auto 40px;
+    padding: 28px 24px;
+    background-color: #fff8f0;
+    border: 1px solid #e8d8c4;
+    border-radius: 14px;
+}
+
+.container > h1 {
+    display: none;
+}
+
+/* ── Input groups ── */
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #7a5c3e;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-bottom: 6px;
+}
+
+.input-group select {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #d6c4ae;
+    border-radius: 8px;
+    background-color: #fffaf5;
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    color: #4a3320;
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23a07850' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.input-group select:focus {
+    outline: none;
+    border-color: #c08050;
+}
+
+/* ── Divider ── */
+.divider {
+    height: 1px;
+    background: #e8d8c4;
+    margin: 20px 0;
+}
+
+/* ── Button ── */
+.but button {
+    width: 100%;
+    padding: 13px;
+    background-color: #7a4f2e;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Lato', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.but button:hover {
+    background-color: #5a3820;
+}
+
+.but button:active {
+    transform: scale(0.98);
+}
+
+/* ── Result box ── */
+.output {
+    margin-top: 20px;
+    background-color: #fdf0e0;
+    border: 1px solid #e0c9a8;
+    border-radius: 10px;
+    padding: 18px 20px;
+    text-align: center;
+    min-height: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.output h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: #5a3e28;
+    font-weight: 600;
+}
+
+.output h2 span {
+    color: #7a4f2e;
+}
